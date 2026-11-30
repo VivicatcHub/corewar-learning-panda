@@ -1,0 +1,13 @@
+# Compiled champions
+*.cor
+
+# Memory dumps written by the VM (L / X keys in -gui mode)
+mem_dump_cycle_*.txt
+own_dump_cycle_*.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
